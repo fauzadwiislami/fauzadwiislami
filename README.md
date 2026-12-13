@@ -20,3 +20,17 @@ Here are some ideas to get you started:
 
 
 - 🏫📚I’m currently studying at CCIT faculty of engineering, Universitas Indonesia
+
+##### Skills
+
+[![My Skills](https://skillicons.dev/icons?i=python,html,css,c,javascript,mongodb,mysql,androidstudio,vscode&perline=3)](https://skillicons.dev)
+
+
+<img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=Streamlit&logoColor=white" />
+
+<img src="https://img.shields.io/badge/Microsoft_Excel-217346?style=for-the-badge&logo=microsoft-excel&logoColor=white" />
+
+
+##### Connect with Me
+
+![https://www.linkedin.com/in/fauzadwiislami/](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)
