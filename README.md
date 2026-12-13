@@ -1,4 +1,7 @@
-## Hi there 👋
+## Hello World! I'm Fauza Dwi Islami 👋
+
+![fauzadwiislami](img/github-header-banner.png)
+
 
 <!--
 **fauzadwiislami/fauzadwiislami** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
@@ -14,3 +17,6 @@ Here are some ideas to get you started:
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
 -->
+
+
+- 🏫📚I’m currently studying at CCIT faculty of engineering, Universitas Indonesia
